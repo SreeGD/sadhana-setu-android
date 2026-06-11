@@ -1,0 +1,41 @@
+{
+  "packageId": "io.github.sreegd.sadhanasetu",
+  "host": "sreegd.github.io",
+  "name": "Sadhana Setu",
+  "launcherName": "Sadhana",
+  "display": "standalone",
+  "themeColor": "#FFFBF3",
+  "themeColorDark": "#FFFBF3",
+  "navigationColor": "#FFFBF3",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#FFFBF3",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#FFFBF3",
+  "enableNotifications": false,
+  "startUrl": "/sadhana-setu/",
+  "iconUrl": "https://sreegd.github.io/sadhana-setu/icons/icon-512.png",
+  "maskableIconUrl": "https://sreegd.github.io/sadhana-setu/icons/icon-maskable-512.png",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": {
+    "path": "/Users/sree/keystores/sadhana-setu.keystore",
+    "alias": "android"
+  },
+  "splashScreenFadeOutDuration": 300,
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "orientation": "default",
+  "fingerprints": [],
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://sreegd.github.io/sadhana-setu/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "minSdkVersion": 21
+}
